@@ -1,12 +1,22 @@
 # Jake
 
-A desktop AI agent for Windows. Jake plans a task, does it with your files and commands, then checks the result.
+A desktop AI agent for Windows and Mac. Jake plans a task, does it with your files and commands, then checks the result.
 
 ## Download
 
-Get **Jake-Setup.exe** from the [latest release](https://github.com/menoktwitch-art/Jake-App/releases/latest) and run it.
+Get the file for your computer from the [latest release](https://github.com/menoktwitch-art/Jake-App/releases/latest):
 
-Windows may show "Windows protected your PC", because the installer is not signed. Choose **More info**, then **Run anyway**.
+| Computer | File |
+|---|---|
+| Windows (64-bit) | **Jake-Setup.exe** |
+| Mac with Apple Silicon (M1 or newer) | **Jake-Mac-arm64.dmg** |
+| Mac with Intel (not tested yet) | **Jake-Mac-x64.dmg** |
+
+Macs need macOS 13 or newer.
+
+**Windows:** run the file. Windows may show "Windows protected your PC", because the installer is not signed. Choose **More info**, then **Run anyway**.
+
+**Mac:** open the file and drag Jake into Applications. The first time you open Jake, macOS blocks it, because it is not signed by a registered Apple developer. Click **Done**, then go to **System Settings > Privacy & Security** and click **Open Anyway**. Live Control also needs the Microphone, Screen Recording and Accessibility permissions.
 
 ## What it does
 
